@@ -1,6 +1,6 @@
-Revisions to SingaporeNews visualization for ArtScience Museum exhibition
+# Revisions to SingaporeNews visualization for ArtScience Museum exhibition
 
-All data structures will now be sourced from Abstracts 1845-2014
+## All data structures will now be sourced from Abstracts 1845-2014
 
 **Data**
 
