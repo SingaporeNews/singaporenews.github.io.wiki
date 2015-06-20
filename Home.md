@@ -1,8 +1,11 @@
-## Revisions to SingaporeNews visualization for ArtScience Museum exhibition
+## Revamp of The Singapore News Story for ArtScience Museum exhibition
 
-All data structures will now be sourced from Abstracts 1845-2014
+**Data source**
+The content of the visualization will be upgraded to 50-word abstracts of all available articles from the Straits Times, from 1845-2009. Previously, only headlines from Page 1 in the years 1955-2009 are considered. As before, the abstracts will be sourced from [digitized archives of the National Library Board](http://eresources.nlb.gov.sg/newspapers/Microfilm/Reel.aspx?title=f81a4017-bb01-4faf-8b69-ae4cd08ffb17).
 
-**Data**
+**Data cleaning**
+
+**Visualization**
 
 1. Frequency chart: Word by year matrix, populated by frequency
 
